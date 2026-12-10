@@ -28,13 +28,13 @@ What you are seeing here is using a modified github action by [cniesen](https://
 			</a>
 		</td>
 		<td>
-			2026/12/7 5:03 AM UTC
+			2026/12/8 12:00 AM UTC
 		</td>
 		<td>
-			329
+			330
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/melogabriel/repositories-views-counter/raw/master/graph/411425982/small/year.png" height="20"> 1681
+			<img alt="Response time graph" src="https://github.com/melogabriel/repositories-views-counter/raw/master/graph/411425982/small/year.png" height="20"> 1682
 		</td>
 	</tr>
 	<tr>
@@ -44,13 +44,13 @@ What you are seeing here is using a modified github action by [cniesen](https://
 			</a>
 		</td>
 		<td>
-			2026/12/7 5:03 AM UTC
+			2026/12/8 12:00 AM UTC
 		</td>
 		<td>
-			236
+			238
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/melogabriel/repositories-views-counter/raw/master/graph/633030414/small/year.png" height="20"> 434
+			<img alt="Response time graph" src="https://github.com/melogabriel/repositories-views-counter/raw/master/graph/633030414/small/year.png" height="20"> 436
 		</td>
 	</tr>
 	<tr>
@@ -60,66 +60,18 @@ What you are seeing here is using a modified github action by [cniesen](https://
 			</a>
 		</td>
 		<td>
-			2026/12/7 5:03 AM UTC
+			2026/12/8 12:00 AM UTC
 		</td>
 		<td>
-			1027
+			1029
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/melogabriel/repositories-views-counter/raw/master/graph/946732374/small/year.png" height="20"> 2865
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/melogabriel/repositories-views-counter/tree/master/readme/959189261/year.md">
-				tinfoil-shops
-			</a>
-		</td>
-		<td>
-			2026/12/7 12:00 AM UTC
-		</td>
-		<td>
-			275438
-		</td>
-		<td>
-			<img alt="Response time graph" src="https://github.com/melogabriel/repositories-views-counter/raw/master/graph/959189261/small/year.png" height="20"> 432371
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/melogabriel/repositories-views-counter/tree/master/readme/964844222/year.md">
-				tinfoil-shops-status
-			</a>
-		</td>
-		<td>
-			2026/12/7 12:00 AM UTC
-		</td>
-		<td>
-			72633
-		</td>
-		<td>
-			<img alt="Response time graph" src="https://github.com/melogabriel/repositories-views-counter/raw/master/graph/964844222/small/year.png" height="20"> 112906
-		</td>
-	</tr>
-	<tr>
-		<td>
-			<a href="https://github.com/melogabriel/repositories-views-counter/tree/master/readme/985317875/year.md">
-				OpenNX/opennx.github.io
-			</a>
-		</td>
-		<td>
-			2026/12/7 12:00 AM UTC
-		</td>
-		<td>
-			29858
-		</td>
-		<td>
-			<img alt="Response time graph" src="https://github.com/melogabriel/repositories-views-counter/raw/master/graph/985317875/small/year.png" height="20"> 47816
+			<img alt="Response time graph" src="https://github.com/melogabriel/repositories-views-counter/raw/master/graph/946732374/small/year.png" height="20"> 2867
 		</td>
 	</tr>
 </table>
 
-<small><i>Last updated on 2026/12/9 7:37 PM UTC</i></small>
+<small><i>Last updated on 2026/12/10 11:58 AM UTC</i></small>
 
 ## ✂️Copy and 📋 Paste
 ### Total Views Badge
